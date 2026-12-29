@@ -1,6 +1,6 @@
 {
-  "version": 6,
-  "updated": "2026-11-02",
+  "version": 7,
+  "updated": "2026-12-29",
   "bibles": [
     {
       "id": "ASV",
@@ -207,12 +207,12 @@
       "region": "Africa",
       "category": "african",
       "filename": "songs/songs_rrz.json",
-      "version": 3,
+      "version": 4,
       "size_kb": 218,
       "count": 316,
       "bundled": false,
       "description": "Runyankole Rukiga hymnal - Centenary Publishing House Ltd.",
-      "hash": "3b3812ff966a06d4"
+      "hash": "7f7efa9720ff27ee"
     }
   ],
   "devotions": [
